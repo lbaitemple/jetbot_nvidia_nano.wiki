@@ -9,6 +9,7 @@ sudo apt install protobuf-c-compiler protobuf-compiler   libprotobuf-dev  -y
 sudo pip3 install scikit-build opencv-python 
 sudo pip3 install albumentations==0.4.5
 sudo pip3 install torchvision --upgrade
+sudo pip3 install onnx
 sudo pip3 install pycuda 
 ```
 
