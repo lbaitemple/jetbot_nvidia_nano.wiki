@@ -5,7 +5,7 @@ https://github.com/Rapternmn/PyTorch-Onnx-Tensorrt
 
 ```
 sudo apt install -y python3-skimage  python3-skimage-lib
-sudo apt install protobuf-c-compiler  libprotobuf-dev  -y
+sudo apt install protobuf-c-compiler protobuf-compiler   libprotobuf-dev  -y
 sudo pip3 install scikit-build opencv-python 
 sudo pip3 install albumentations==0.4.5
 sudo pip3 install torchvision --upgrade
